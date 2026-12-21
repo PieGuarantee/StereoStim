@@ -18,7 +18,7 @@ MUSIC_FOLDER = "/Users/YOURNAME/Documents/untitled folder/c"  # Update this path
 
 PLAY_DURATION_SECONDS = 15 * 60     # Play for 15 minutes
 QUIET_DURATION_SECONDS = 45 * 60    # Pause for 45 minute sleep period
-RAMP_DURATION_SECONDS = 5 * 60      # Fade in over 5 minutes wake-up
+RAMP_DURATION_SECONDS = 5 * 60      # Fade in/ramp up over 5 minutes wake-up
 TARGET_SYSTEM_VOLUME = 100          # Target macOS volume percentage (0-100)
 # =================================================
 
@@ -139,7 +139,8 @@ def play_with_volume_lock(duration: int, locked_volume: int) -> None:
 
 def main():
 
-    time.sleep(5*60)
+    # Sleep for 10 minutes to let you get yourself locked in before things get interesting.
+    time.sleep(10*60)
     
     mp3_files = get_mp3_files(MUSIC_FOLDER)
     if not mp3_files:

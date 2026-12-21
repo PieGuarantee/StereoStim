@@ -7,6 +7,7 @@ import vlc
 
 #
 # overnight.py
+# be sure you do a "pip3 install python-vlc" or you will get errors about a missing vlc module
 #
 # Python script for MacOS with VLC
 # From a folder of MP3 stereostim files, loads them into a randomized VLC playlist
